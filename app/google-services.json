@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "619991946254",
+    "project_id": "pruebafirebase-23e37",
+    "storage_bucket": "pruebafirebase-23e37.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:619991946254:android:8c828fc4ef0255a84b585f",
+        "android_client_info": {
+          "package_name": "com.example.tiendavirtual"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyi0aXhnKi7leOxsDK2lB0rC9UPKD_GRY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
